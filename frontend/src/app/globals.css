@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: 0 0% 93%;
+  --mist: 240 6% 6%;
+  --line: 0 0% 100%;
+  --card: 240 5% 9%;
+  --accent: 0 0% 75%;
+  --accent-hover: 0 0% 65%;
+  --glow: 0 0% 13%;
+  --sand: 240 5% 11%;
+  --surface-elevated: 240 5% 14%;
+  --text-secondary: 230 5% 56%;
+  --text-tertiary: 230 4% 42%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: hsl(var(--ink));
+  background: #0c0c10;
+  background-image: radial-gradient(ellipse 80% 50% at 50% -20%, hsla(0,0%,100%,0.03), transparent);
+  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.display-font {
+  font-family: "Newsreader", "Iowan Old Style", "Palatino Linotype", serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
